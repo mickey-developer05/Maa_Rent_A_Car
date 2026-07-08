@@ -1,0 +1,107 @@
+@font-face {
+    font-family: 'Noto Sans Bengali';
+    src: url('NotoSansBengali-Black.eot');
+    src: url('NotoSansBengali-Black.eot?#iefix') format('embedded-opentype'),
+        url('NotoSansBengali-Black.woff2') format('woff2'),
+        url('NotoSansBengali-Black.woff') format('woff'),
+        url('NotoSansBengali-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Noto Sans Bengali';
+    src: url('NotoSansBengali-Bold.eot');
+    src: url('NotoSansBengali-Bold.eot?#iefix') format('embedded-opentype'),
+        url('NotoSansBengali-Bold.woff2') format('woff2'),
+        url('NotoSansBengali-Bold.woff') format('woff'),
+        url('NotoSansBengali-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Noto Sans Bengali';
+    src: url('NotoSansBengali-ExtraLight.eot');
+    src: url('NotoSansBengali-ExtraLight.eot?#iefix') format('embedded-opentype'),
+        url('NotoSansBengali-ExtraLight.woff2') format('woff2'),
+        url('NotoSansBengali-ExtraLight.woff') format('woff'),
+        url('NotoSansBengali-ExtraLight.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Noto Sans Bengali';
+    src: url('NotoSansBengali-ExtraBold.eot');
+    src: url('NotoSansBengali-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('NotoSansBengali-ExtraBold.woff2') format('woff2'),
+        url('NotoSansBengali-ExtraBold.woff') format('woff'),
+        url('NotoSansBengali-ExtraBold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Noto Sans Bengali';
+    src: url('NotoSansBengali-Light.eot');
+    src: url('NotoSansBengali-Light.eot?#iefix') format('embedded-opentype'),
+        url('NotoSansBengali-Light.woff2') format('woff2'),
+        url('NotoSansBengali-Light.woff') format('woff'),
+        url('NotoSansBengali-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Noto Sans Bengali';
+    src: url('NotoSansBengali-Medium.eot');
+    src: url('NotoSansBengali-Medium.eot?#iefix') format('embedded-opentype'),
+        url('NotoSansBengali-Medium.woff2') format('woff2'),
+        url('NotoSansBengali-Medium.woff') format('woff'),
+        url('NotoSansBengali-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Noto Sans Bengali';
+    src: url('NotoSansBengali-Regular.eot');
+    src: url('NotoSansBengali-Regular.eot?#iefix') format('embedded-opentype'),
+        url('NotoSansBengali-Regular.woff2') format('woff2'),
+        url('NotoSansBengali-Regular.woff') format('woff'),
+        url('NotoSansBengali-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Noto Sans Bengali';
+    src: url('NotoSansBengali-SemiBold.eot');
+    src: url('NotoSansBengali-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('NotoSansBengali-SemiBold.woff2') format('woff2'),
+        url('NotoSansBengali-SemiBold.woff') format('woff'),
+        url('NotoSansBengali-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Noto Sans Bengali';
+    src: url('NotoSansBengali-Thin.eot');
+    src: url('NotoSansBengali-Thin.eot?#iefix') format('embedded-opentype'),
+        url('NotoSansBengali-Thin.woff2') format('woff2'),
+        url('NotoSansBengali-Thin.woff') format('woff'),
+        url('NotoSansBengali-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}

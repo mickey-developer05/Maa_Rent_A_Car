@@ -1,0 +1,14 @@
+{
+    "system_title": "My System",
+    "smtp_transport": "smtp",
+    "smtp_url": "",
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": "587",
+    "smtp_encryption": "tls",
+    "smtp_username": "maarentacarprivateservice@gmail.com",
+    "smtp_password": "lsesmucevivekugq",
+    "database_connection": "mysql",
+    "database_name": "car_rental",
+    "database_username": "root",
+    "database_password": ""
+}

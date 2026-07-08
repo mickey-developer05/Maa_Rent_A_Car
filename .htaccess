@@ -1,0 +1,80 @@
+<IfModule mod_rewrite.c>
+    <IfModule mod_negotiation.c>
+        Options -MultiViews -Indexes
+    </IfModule>
+
+    RewriteEngine On
+
+    # Handle Authorization Header
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    # Redirect Trailing Slashes If Not A Folder...
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_URI} (.+)/$
+    RewriteRule ^ %1 [L,R=301]
+
+    # Send Requests To Front Controller...
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [L]
+
+    # Block dangerous HTTP methods
+    # <Limit TRACE DELETE>
+    #     Deny from all
+    # </Limit>
+
+    # Block access to .env and other sensitive files
+    <FilesMatch "^\.">
+        Order allow,deny
+        Deny from all
+    </FilesMatch>
+
+    <Files .env>
+        Order allow,deny
+        Deny from all
+    </Files>
+
+    <Files "system_config.json">
+        Order allow,deny
+        Deny from all
+    </Files>
+
+    <Files composer.json>
+        Order allow,deny
+        Deny from all
+    </Files>
+
+    <Files artisan>
+        Order allow,deny
+        Deny from all
+    </Files>
+
+    # Block access to system files and backups
+    <FilesMatch "(^\.|composer\.(lock|json)|phpunit\.xml|artisan|.*\.log|.*\.key|.*\.sql|.*\.sqlite)$">
+        Order allow,deny
+        Deny from all
+    </FilesMatch>
+
+    # Block access to git and version control files
+    <FilesMatch "(\.git|\.svn|\.hg|\.bzr|_darcs|\.DS_Store|Thumbs\.db|desktop\.ini)">
+        Order allow,deny
+        Deny from all
+    </FilesMatch>
+
+    # Protect against XSS (Cross-Site Scripting) by setting appropriate HTTP headers
+    Header set X-XSS-Protection "1; mode=block"
+    Header set X-Content-Type-Options "nosniff"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+
+    # Restrict access to backup and sensitive files
+    <FilesMatch "\.(bak|zip|tar|sql|log)$">
+        Deny from all
+    </FilesMatch>
+
+    # Enable Gzip compression
+    <IfModule mod_deflate.c>
+        AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json application/xml application/xml+rss text/xml image/svg+xml
+    </IfModule>
+
+</IfModule>
