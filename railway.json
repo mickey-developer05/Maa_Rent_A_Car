@@ -1,0 +1,13 @@
+{
+  "build": {
+    "builder": "nixpacks",
+    "nixpacksConfig": {
+      "providers": ["php"],
+      "phases": {
+        "setup": {
+          "aptPkgs": ["php-mysql"]
+        }
+      }
+    }
+  }
+}
